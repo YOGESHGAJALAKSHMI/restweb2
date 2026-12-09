@@ -102,14 +102,14 @@ p{
     font-weight:90px;
     font-size:50px;
 }
-.dinesh{
+.yogesh{
     justify-content:center;
     display:flex;
     align-items:center;
     gap:70px;
 
 }
-.dinesh img{
+yogesh img{
     width:450px;
     height:350px;
 }
